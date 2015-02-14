@@ -12,7 +12,7 @@ Policies: `none`
 
 Expects: `none`
 
-Returns: `[] (game)`
+Returns: `[]` [Game](https://github.com/haus11/cgd-lobby/wiki/Models#game-model)
 
 **Description:** Returns an array of open, non started and non finished games. A request automatically subscribes the socket to [game create events](https://github.com/haus11/cgd-lobby/wiki/Events#game).
 
@@ -28,7 +28,7 @@ Expects:
 * (sessionMax) `number` defines maximum amount of sessions to play - Default: 3
 * (playerMax) `number` defines maximum amount of player slots - Default: 20
 
-Returns: `object (game)`
+Returns: `object` [Game](https://github.com/haus11/cgd-lobby/wiki/Models#game-model)
 
 **Description:** Creates a game for a specific module (key for assignment) and returns the new game object. The socket which creates the game is automatically subscribed to the model for further events and is set as game master. Success emits [game create event](https://github.com/haus11/cgd-lobby/wiki/Events#game).
 
@@ -41,7 +41,7 @@ Policies: `none`
 Expects:
 * username `string` username for the player who wants to join
 
-Returns: `object (game)`
+Returns: `object` [Game](https://github.com/haus11/cgd-lobby/wiki/Models#game-model)
 
 **Description:** Adds a new user to an existing game. The socket which joins the game is automatically subscribed to the model for further events and is set as player. Success emits [player join event](https://github.com/haus11/cgd-lobby/wiki/Events#gameplayerjoined).
 
@@ -53,7 +53,7 @@ Policies: [isParticipating](https://github.com/haus11/cgd-lobby/wiki/Policies#is
 
 Expects: `none`
 
-Returns: `object (game)`
+Returns: `object` [Game](https://github.com/haus11/cgd-lobby/wiki/Models#game-model)
 
 **Description:** Removes a new user from an existing game. The socket which leaves the game is automatically unsubscribed to the model for further events. Success emits [player leave event](https://github.com/haus11/cgd-lobby/wiki/Events#gameplayerleaved).
 
@@ -69,7 +69,7 @@ Expects:
 * (sessionMax) `number` defines maximum amount of sessions to play
 * (playerMax) `number` defines maximum amount of player slots
 
-Returns: `object (game)`
+Returns: `object` [Game](https://github.com/haus11/cgd-lobby/wiki/Models#game-model)
 
 **Description:** Updates specific game settings and returns the updated game model. Success can emit game [update](https://github.com/haus11/cgd-lobby/wiki/Events#game), [start](https://github.com/haus11/cgd-lobby/wiki/Events#gamestarted) or [finished](https://github.com/haus11/cgd-lobby/wiki/Events#gamefinished) event.
 
@@ -81,7 +81,7 @@ Policies: [isParticipating](https://github.com/haus11/cgd-lobby/wiki/Policies#is
 
 Expects: `none`
 
-Returns: `object (game)`
+Returns: `object` [Game](https://github.com/haus11/cgd-lobby/wiki/Models#game-model)
 
 **Description:** Sets deleted flag to true and returns destroyed game. Success emits [game destroy event](https://github.com/haus11/cgd-lobby/wiki/Events#game).
 
