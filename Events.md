@@ -1,5 +1,9 @@
 ### Game Events
 
+#####game
+
+Emit for all game classroom watchers when a new game was created.
+
 #####game:playerJoined
 
 Emit for all game instance room subscriptions when a new player joins.
