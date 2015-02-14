@@ -83,6 +83,6 @@ Expects: `none`
 
 Returns: `object (game)`
 
-**Description:** Sets deleted flag to true and returns destroyed game. Success emits [game destroy event](https://github.com/haus11/cgd-lobby/wiki/Events#gamedestroyed).
+**Description:** Sets deleted flag to true and returns destroyed game. Success emits [game destroy event](https://github.com/haus11/cgd-lobby/wiki/Events#game).
 
 Payload Example: `none`
