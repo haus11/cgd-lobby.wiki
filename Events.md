@@ -10,7 +10,7 @@ Emit for all game instance room subscriptions when a new player joins.
 
 #####game:playerLeaved
 
-Emit for all game instance room subscriptions when a new player leaves.
+Emit for all game instance room subscriptions when a player leaves.
 
 #####game:started
 
