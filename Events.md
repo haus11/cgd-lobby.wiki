@@ -2,7 +2,9 @@
 
 #####game
 
-Emit for all game classroom watchers when a new game was created.
+verb: `updated`, `created`, `destroyed`
+
+Emit for all game watchers and subscriptions when a game was created, updated or destroyed.
 
 #####game:playerJoined
 
