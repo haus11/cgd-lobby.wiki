@@ -2,7 +2,7 @@
 
 ###Information
 
-**Global Policies:** `isSocket`
+**Global Policies:** [isSocket](https://github.com/haus11/cgd-lobby/wiki/Policies#issocket)
 
 ###Routes
 
@@ -20,7 +20,7 @@ Payload Example: `none`
 
 #### POST /game
 
-Policies: `isSocket`
+Policies: [isSocket](https://github.com/haus11/cgd-lobby/wiki/Policies#issocket)
 
 Expects:
 * secret `string` module key for assignment (Apple Market, Entry&Exit)
@@ -49,7 +49,7 @@ Payload Example: `{"username":"moehlone"}`
 
 #### PUT /game/:id/leave
 
-Policies: `isParticipating`
+Policies: [isParticipating](https://github.com/haus11/cgd-lobby/wiki/Policies#isparticipating)
 
 Expects: `none`
 
@@ -61,7 +61,7 @@ Payload Example: `none`
 
 #### PUT /game/:id
 
-Policies: `isParticipating`, `isMaster`
+Policies: [isParticipating](https://github.com/haus11/cgd-lobby/wiki/Policies#isparticipating), [isMaster](https://github.com/haus11/cgd-lobby/wiki/Policies#ismaster)
 
 Expects:
 * (started) `boolean` setting to true emits event to all subscribers, that game was started
@@ -77,7 +77,7 @@ Payload Example: {"started":true}
 
 #### DELETE /game/:id
 
-Policies: `isParticipating`, `isMaster`
+Policies: [isParticipating](https://github.com/haus11/cgd-lobby/wiki/Policies#isparticipating), [isMaster](https://github.com/haus11/cgd-lobby/wiki/Policies#ismaster)
 
 Expects: `none`
 
