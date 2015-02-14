@@ -21,7 +21,3 @@ Emit for all game instance room subscriptions when game was started by game mast
 #####game:finished
 
 Emit for all game instance room subscriptions when a game was finished by game master.
-
-#####game:destroyed
-
-Emit for all game instance room subscriptions when a game was deleted by game master.
