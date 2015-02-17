@@ -64,16 +64,42 @@ Payload Example: `none`
 Policies: [isParticipating](https://github.com/haus11/cgd-lobby/wiki/Policies#isparticipating), [isMaster](https://github.com/haus11/cgd-lobby/wiki/Policies#ismaster)
 
 Expects:
-* (started) `boolean` setting to true emits event to all subscribers, that game was started
-* (finished) `boolean` setting to true emits event to all subscribers, that game was finished
-* (sessionMax) `number` defines maximum amount of sessions to play
+* (name) `string` change name
 * (playerMax) `number` defines maximum amount of player slots
 
 Returns: `object` [Game](https://github.com/haus11/cgd-lobby/wiki/Models#game-model)
 
-**Description:** Updates specific game settings and returns the updated game model. Success can emit game [update](https://github.com/haus11/cgd-lobby/wiki/Events#game), [start](https://github.com/haus11/cgd-lobby/wiki/Events#gamestarted) or [finished](https://github.com/haus11/cgd-lobby/wiki/Events#gamefinished) event.
+**Description:** Updates specific game settings and returns the updated game model. Can only be done when game is not already started. Success can emit game [update](https://github.com/haus11/cgd-lobby/wiki/Events#game), [start](https://github.com/haus11/cgd-lobby/wiki/Events#gamestarted) or [finished](https://github.com/haus11/cgd-lobby/wiki/Events#gamefinished) event.
 
-Payload Example: {"started":true}
+Payload Example: {"name":"changedName"}
+
+
+#### PUT /game/:id/start
+
+Policies: [isParticipating](https://github.com/haus11/cgd-lobby/wiki/Policies#isparticipating), [isMaster](https://github.com/haus11/cgd-lobby/wiki/Policies#ismaster)
+
+Expects:
+* nothing
+
+Returns: `object` [Game](https://github.com/haus11/cgd-lobby/wiki/Models#game-model)
+
+**Description:** Starts a specific game and returns the updated game model. Success can emit game [start](https://github.com/haus11/cgd-lobby/wiki/Events#gamestarted) event.
+
+Payload Example: `none`
+
+
+#### PUT /game/:id/finish
+
+Policies: [isParticipating](https://github.com/haus11/cgd-lobby/wiki/Policies#isparticipating), [isMaster](https://github.com/haus11/cgd-lobby/wiki/Policies#ismaster)
+
+Expects:
+* nothing
+
+Returns: `object` [Game](https://github.com/haus11/cgd-lobby/wiki/Models#game-model)
+
+**Description:** Finishes a specific game and returns the updated game model. Success can emit game [finished](https://github.com/haus11/cgd-lobby/wiki/Events#gamefinished) event.
+
+Payload Example: `none`
 
 #### DELETE /game/:id
 
